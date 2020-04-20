@@ -1,5 +1,5 @@
 # Group Members and Work Breakdown
-* Christina Hu-Lee
-* Chanu Choi
-* Lianne Bisch
-* Richard Schaubeck
+* Christina Hu-Lee - Team Lead
+* Chanu Choi - Frontend
+* Lianne Bisch - Backend
+* Richard Schaubeck - Flex
